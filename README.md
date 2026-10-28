@@ -64,6 +64,85 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-9GAG is a company surfaced as a portfolio company of 500-global, y-combinator and added to the API Evangelist network as a stub for enrichment. This profile is a lead awaiting the enrichment pipeline.
+9GAG is a Hong Kong-based global entertainment platform founded in 2008 with the mission to "make the world happier." It is one of the largest meme and user-generated humor communities on the internet, distributing funny images, GIFs, and videos across its website and iOS/Android apps to an audience of 150-200 million people and billions of monthly video views. 9GAG operates consumer-facing products (the 9GAG feed, 9GAG Pro subscription, and related community features) rather than a public developer API program; it was surfaced in the API Evangelist network as a venture-backed company (500 Global, Y Combinator, Freestyle Capital, True Ventures, First Round Capital, Greycroft) and has been enriched with its real public web, policy, and security surfaces. No official public API or developer portal is published as of this enrichment; the community libraries that exist are unofficial and reverse-engineered.
 
-Backed by: 500-global, y-combinator — https://9gag.com
+**Areas:** Company · Entertainment · Social Media · Memes · Content · Media · Community · Mobile
+
+## 9GAG on APIs.io
+
+Everything profiled for 9GAG is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/9gag/](https://apis.io/providers/9gag/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [9Gag Domain Security](https://apis.io/security/9gag/9gag-domain-security/)
+- [9Gag Vulnerability Disclosure](https://apis.io/security/9gag/9gag-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://9gag.com)
+- [Support](https://about.9gag.com/contact)
+- [Blog](https://about.9gag.com/9gag-blog)
+- [Security](https://9gag.com/.well-known/security.txt)
+- [Terms of service](https://about.9gag.com/tos)
+- [Privacy policy](https://about.9gag.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 11.8** — emerging · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 5.3 |
+| Developer ergonomics | 7.1 |
+| Access clarity | 21.1 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/9gag/](https://apis.io/providers/9gag/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for 9GAG: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/9gag/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
