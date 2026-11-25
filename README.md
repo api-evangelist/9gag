@@ -80,8 +80,8 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [9Gag Domain Security](https://apis.io/security/9gag/9gag-domain-security/)
-- [9Gag Vulnerability Disclosure](https://apis.io/security/9gag/9gag-vulnerability-disclosure/)
+- [9GAG Domain Security](https://apis.io/security/9gag/9gag-domain-security/)
+- [9GAG Vulnerability Disclosure](https://apis.io/security/9gag/9gag-vulnerability-disclosure/)
 
 ## Where to find this API
 
@@ -96,16 +96,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 11.8** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 14.2** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 21.1 |
+| Access clarity | 29.8 |
 
 **Agent readiness 0.0** — human-only
 
@@ -130,6 +130,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
 
